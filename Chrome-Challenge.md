@@ -26,6 +26,7 @@ What is the password found in the second index?
 ``Answer format: ************``
 
 ##STEP - 01##
+
 Click on Download the Task Files, unzip the file and open the pcap file with WireShark
 
 if you look at the Protocol Hierarchy Statistics ( click on Statistics --> Protocol Hierarchy) you will find the capture is mostly SMB2
@@ -97,9 +98,9 @@ AES is a symetric cypher, so let try to decrypt the file **encrypted_files **wit
 1. Load the file encrypted_files;
 2. Add AES Decrypt into the recipe;
 3. copy and paste the key "PjoM95MpBdz85Kk7ewcXSLWCoAr7mRj1" and the IV "lR3soZqkaWZ9ojTX";
-4. Since we are dealing with a binary file, make sure that the **Input **and the **Output **is **Raw**;
+4. Since we are dealing with a binary file, make sure that the **Input** and the **Output** is **Raw** ;
 5. Click on "Save Output to file" and rename the file as files.zip, then click Ok;
-6. Extract the zip file, and you will have the **AppData **folder of a user;
+6. Extract the zip file, and you will have the **AppData** folder of a user;
 
 
 
